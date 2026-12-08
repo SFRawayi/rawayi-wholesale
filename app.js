@@ -1,4 +1,4 @@
-const C = window.RAWAYI;
+const C = window.SITE;
 const MENU = [
   ["Shop All","all"],["New Arrivals","new"],
   ["Shirts","shirts",[["Linen Shirts","linen"],["Embroidered Shirts","embroidered"],["Vacation Wear Shirt","vacation"],["Stripe Shirts","stripe"],["Printed Shirts","printed"],["Sorin Shirts","sorin"]]],
@@ -6,19 +6,17 @@ const MENU = [
   ["Kurta","kurta",[["Haldi","haldi"],["Sangeet","sangeet"],["Mehandi","mehandi"]]]
 ];
 const NAMES = {}; MENU.forEach(([n,k,s]) => { NAMES[k]=n; (s||[]).forEach(([a,b]) => NAMES[b]=a); });
-const FILES = "https://rawayi.com/cdn/shop/files/";
+const FILES = "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/";
 const esc = s => String(s??"").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $ = (s,r=document) => r.querySelector(s), $$ = (s,r=document) => [...r.querySelectorAll(s)];
 const q = k => new URLSearchParams(location.search).get(k);
 const pic = (u,w) => /cdn\.shopify\.com|\/cdn\/shop\//.test(u) ? u+(u.includes("?")?"&":"?")+"width="+w : u;
 const link = k => `collection.html?c=${k}`;
-const wa = t => `https://wa.me/${C.whatsapp}?text=${encodeURIComponent(t)}`;
 const range = p => p.sizes.length>1 ? `${p.sizes[0]}–${p.sizes.at(-1)}` : p.sizes[0];
 const plural = (n,w) => `${n} ${w}${n===1?"":"s"}`;
 const ico = {
  search:'<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 5 5"/></svg>',
  user:'<svg viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4"/><path d="M4 21c0-4 3-6 8-6s8 2 8 6"/></svg>',
- chat:'<svg viewBox="0 0 24 24"><path d="M3 21l1.6-5A9 9 0 1 1 8 19.4z"/><path d="M8.5 9.5c.5 3 3 5.500 6 6l1.500-2-2.500-1-1 1c-1-.5-2-1.500-2.500-2.500l1-1-1-2.500z"/></svg>',
  menu:'<svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>',
  down:'<svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4"><path d="m2 4 4 4 4-4"/></svg>'
 };
@@ -33,18 +31,18 @@ function chrome(){
   $("#top").outerHTML = `<div class="bar">Wholesale orders start at ${C.minSets} sets per style</div>
   <header class="head"><div class="head-in">
    <button class="burger" aria-label="Menu" aria-expanded="false">${ico.menu}</button>
-   <a class="logo" href="index.html"><img src="${FILES}Asset_4c_1.png?v=1708072491&width=400" alt="Rawayi Wholesale home" width="400" height="171"></a>
+   <a class="logo" href="index.html" aria-label="${C.brand} home"><b>Shantivijay</b><span>Fashion</span></a>
    <nav class="nav" aria-label="Main"><ul>${MENU.map(([n,k,s]) => `<li><div class="row">${a(n,k)}${s?`<button aria-label="Show ${n} menu" aria-expanded="false">${ico.down}</button>`:""}</div>${s?`<ul class="sub">${s.map(([x,y])=>`<li>${a(x,y)}</li>`).join("")}</ul>`:""}</li>`).join("")}</ul></nav>
-   <div class="icons"><button class="sb" aria-label="Search" aria-expanded="false">${ico.search}</button><a class="team" href="manage.html" aria-label="Team: manage stock" title="Team: manage stock">${ico.user}</a><a href="${wa("Hi Rawayi, I have a wholesale enquiry.")}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">${ico.chat}</a></div>
+   <div class="icons"><button class="sb" aria-label="Search" aria-expanded="false">${ico.search}</button><a class="team" href="manage.html" aria-label="Team: manage stock" title="Team: manage stock">${ico.user}</a></div>
   </div><form class="search" action="collection.html" role="search"><input name="q" type="search" placeholder="Search by style, colour or fabric" aria-label="Search" value="${esc(q("q"))}"></form></header>`;
   const tog = (b,el) => b.addEventListener("click", () => b.setAttribute("aria-expanded", el.classList.toggle("open")));
   tog($(".burger"), $(".nav")); tog($(".sb"), $(".search"));
   $(".sb").addEventListener("click", () => $(".search").classList.contains("open") && $(".search input").focus());
   $$(".nav .row button").forEach(b => tog(b, b.closest("li")));
-  $("#bottom").outerHTML = `<footer><div class="fg"><div><h3>Rawayi Wholesale</h3><p>Men's linen shirts, short kurtas and festive kurtas for retailers and boutiques across India.</p></div>
+  $("#bottom").outerHTML = `<footer><div class="fg"><div><h3>${C.brand}</h3><p>Men's linen shirts, short kurtas and festive kurtas for retailers and boutiques across India.</p></div>
    <div><h3>Collections</h3><ul>${MENU.map(([n,k])=>`<li>${a(n,k)}</li>`).join("")}</ul></div>
-   <div><h3>Contact</h3><ul><li><a href="${wa("Hi Rawayi, I have a wholesale enquiry.")}">WhatsApp +91 91067 46020</a></li><li><a href="${C.instagram}">Instagram @rawayi.india</a></li><li><a href="${C.shop}">Retail store, rawayi.com</a></li><li><a href="manage.html">Team: manage stock</a></li></ul></div></div>
-   <p class="cp">© Rawayi ${new Date().getFullYear()}</p></footer>`;
+   <div><h3>Team</h3><ul><li><a href="manage.html">Manage stock</a></li></ul></div></div>
+   <p class="cp">© ${C.brand} ${new Date().getFullYear()}</p></footer>`;
 }
 const card = p => `<a class="card" href="product.html?p=${esc(p.id)}"><div class="ph"><img loading="lazy" src="${esc(pic(p.colors[0].image,600))}" alt="${esc(p.title)} in ${esc(p.colors[0].name)}">${anyReady(p)?'<span class="tag">Ready to dispatch</span>':""}</div><h3>${esc(p.title)}</h3><p>${esc(p.fabric)}, ${plural(p.colors.length,"colour")}</p></a>`;
 
@@ -54,12 +52,12 @@ function home(){
   const best = PRODUCTS.filter(p=>p.best).sort((a,b)=>a.best-b.best).slice(0,8);
   const ban = (id,head,text,n,cls="") => { const p = PRODUCTS.find(x=>x.id===id); if(!p) return ""; n=Math.min(n,p.colors.length);
     return `<section class="banner ${cls}"><a class="pics" style="--n:${n}" href="product.html?p=${id}" aria-label="${esc(p.title)}">${p.colors.slice(0,n).map(c=>`<img loading="lazy" src="${esc(pic(c.image,800))}" alt="${esc(p.title)} in ${esc(c.name)}">`).join("")}</a><div class="txt"><h2>${head}</h2><p>${text(p)}</p><a class="btn" href="product.html?p=${id}">View ${esc(p.title.toLowerCase())}</a></div></section>`; };
-  $("#main").innerHTML = `<h1 class="skip">Rawayi Wholesale</h1>
+  $("#main").innerHTML = `<h1 class="skip">${C.brand}</h1>
   <section class="hero" aria-label="Featured collections"><div class="track">${H.map(([k,d,m,t],i)=>`<a href="${link(k)}"><picture><source media="(max-width:760px)" srcset="${FILES+m}&width=1100"><img src="${FILES+d}&width=2400" alt="${t}"${i?' loading="lazy"':""}></picture></a>`).join("")}</div><div class="dots">${H.map((h,i)=>`<button aria-label="Show ${h[3]}" aria-current="${!i}"></button>`).join("")}</div></section>
   <section class="sec wrap"><h2>Best sellers</h2><div class="grid">${best.map(card).join("")}</div><div class="center"><a class="btn ghost" href="${link("all")}">See all ${PRODUCTS.length} styles</a></div></section>
-  <div>${ban("linen-shirt","One linen shirt, every colour your customers ask for",p=>`Our highest-selling shirt on rawayi.com. ${p.fabric}, sizes ${range(p)}, in ${p.colors.length} colours you can mix in one order.`,2)}</div>
+  <div>${ban("linen-shirt","One linen shirt, every colour your customers ask for",p=>`Our highest-selling shirt. ${p.fabric}, sizes ${range(p)}, in ${p.colors.length} colours you can mix in one order.`,2)}</div>
   <section class="sec wrap"><h2>Match the mood</h2><div class="tiles">${T.map(([k,f,t])=>`<a href="${link(k)}"><img loading="lazy" src="${FILES+f}&width=900" alt="${t}"></a>`).join("")}</div></section>
-  <a class="wide" href="${link("short-kurta")}"><picture><source media="(max-width:760px)" srcset="${FILES}ChatGPT_Image_Aug_2_2026_03_32_07_PM.png?v=1785665000&width=1100"><img loading="lazy" src="${FILES}ChatGPT_Image_Aug_2_2026_03_30_36_PM.png?v=1785664999&width=2400" alt="Short kurta collection"></picture></a>
+  <section class="banner"><a class="pics crop" style="--n:1" href="${link("short-kurta")}" aria-label="Short kurtas"><img loading="lazy" src="${FILES}ChatGPT_Image_Aug_2_2026_03_30_36_PM.png?v=1785664999&width=2000" alt="Four men wearing printed short kurtas"></a><div class="txt"><h2>The short kurta collection</h2><p>${plural(PRODUCTS.filter(p=>p.category==="short-kurta").length,"printed style")} in cotton and linen blend.</p><a class="btn" href="${link("short-kurta")}">View short kurtas</a></div></section>
   <section class="sec wrap"><h2>New arrivals</h2><div class="grid">${PRODUCTS.filter(p=>p.new).slice(0,4).map(card).join("")}</div></section>
   <div>${ban("elephant-embroidered-kurta","Embroidered kurtas for the wedding season",p=>`${p.fabric}, sizes ${range(p)}, in ${p.colors.length} colours.`,2,"red")}</div>
   <section class="sec wrap"><h2>How to order</h2><ol class="how"><li><b>Pick your colours</b>The minimum is ${C.minSets} sets per style. Each set has one piece in every size.</li><li><b>Fill the order form</b>Add your shop details at the bottom of the product page.</li><li><b>We confirm and dispatch</b>Stock that is ready ships straight away. Made-to-order sets take ${C.leadTime}.</li></ol></section>`;
@@ -74,7 +72,7 @@ function home(){
 function collection(){
   const k = q("c")||"all", s = (q("q")||"").trim(), words = s.toLowerCase().split(/\s+/).filter(Boolean);
   const list = PRODUCTS.filter(p => words.length ? words.every(w => [p.title,p.fabric,p.category,...(p.tags||[]),...p.colors.map(c=>c.name)].join(" ").toLowerCase().includes(w)) : inCol(p,k));
-  const name = s ? `Results for “${s}”` : NAMES[k]||"Shop All"; document.title = name+" | Rawayi Wholesale";
+  const name = s ? `Results for “${s}”` : NAMES[k]||"Shop All"; document.title = name+" | Shantivijay Fashion";
   const fabs = [...new Set(list.map(p=>p.fabric))]; let f = "";
   $("#main").innerHTML = `<div class="wrap"><div class="chead"><h1>${esc(name)}</h1><p id="cnt" aria-live="polite"></p></div>${fabs.length>1?`<div class="chips" aria-label="Filter by fabric">${["All fabrics",...fabs].map((x,i)=>`<button data-f="${i?esc(x):""}" aria-pressed="${!i}">${esc(x)}</button>`).join("")}</div>`:""}<div id="list" style="padding-bottom:72px"></div></div>`;
   const draw = () => { const l = list.filter(p=>!f||p.fabric===f); $("#cnt").textContent = plural(l.length,"style"); $("#list").innerHTML = l.length?`<div class="grid">${l.map(card).join("")}</div>`:`<p class="empty">Nothing here yet. <a href="${link("all")}" style="text-decoration:underline">See all styles</a></p>`; };
@@ -93,7 +91,7 @@ async function photos(handle){
 function product(){
   const p = PRODUCTS.find(x=>x.id===q("p"));
   if(!p){ $("#main").innerHTML = `<p class="empty">This style is no longer listed. <a href="${link("all")}" style="text-decoration:underline">See all styles</a></p>`; return; }
-  document.title = p.title+" | Rawayi Wholesale";
+  document.title = p.title+" | Shantivijay Fashion";
   const qty = p.colors.map(()=>0); let on = 0; const cache = {}, per = p.sizes.length;
   $("#main").innerHTML = `<div class="wrap"><p class="crumb"><a href="index.html">Home</a> / <a href="${link(p.category)}">${esc(NAMES[p.category]||"Shop All")}</a> / ${esc(p.title)}</p>
   <div class="pdp"><div class="gal one" aria-label="Photos"></div><div class="info"><h1>${esc(p.title)}</h1>
@@ -133,7 +131,7 @@ function product(){
       const u = new URL(C.form.url); u.searchParams.set("usp","pp_url"); u.searchParams.set("embedded","true");
       [["product",`${p.title} (${p.fabric})`],["order",order],["sets",sets],["dispatch",disp]].forEach(([k,v])=>C.form[k]&&u.searchParams.set(C.form[k],v));
       $("#formbox").innerHTML = review+`<iframe title="Wholesale order form" loading="lazy" src="${esc(u)}"></iframe><p class="act"><a href="${esc(u).replace("&amp;embedded=true","")}" target="_blank" rel="noopener" style="text-decoration:underline">Open the form in a new tab</a></p>`;
-    } else $("#formbox").innerHTML = review+`<p class="act"><a class="btn" target="_blank" rel="noopener" href="${wa(`Wholesale order\n${p.title} (${p.fabric})\n${order}\n${sets}\nDispatch: ${disp}`)}">Send this order on WhatsApp</a></p>`;
+    } else $("#formbox").innerHTML = review+`<p class="lead">The order form is not available right now. Please check back soon.</p>`;
   }
   $("#next").onclick = () => { openForm(); $("#order").scrollIntoView(); };
   if(C.requireMinimum) lead(); else openForm();
@@ -146,6 +144,6 @@ function product(){
   try{
     const get = f => fetch(`${f}?t=${Date.now()}`).then(r=>{ if(!r.ok) throw r; return r.json(); });
     [PRODUCTS,STOCK] = await Promise.all([get("products.json"),get("stock.json").catch(()=>({}))]);
-  }catch{ $("#main").innerHTML = `<p class="empty">The catalogue didn't load. Refresh the page, or message us on <a href="${wa("Hi Rawayi, I have a wholesale enquiry.")}" style="text-decoration:underline">WhatsApp</a>.</p>`; return; }
+  }catch{ $("#main").innerHTML = `<p class="empty">The catalogue didn't load. Refresh the page to try again.</p>`; return; }
   ({index:home,collection,product}[document.body.dataset.page])();
 })();

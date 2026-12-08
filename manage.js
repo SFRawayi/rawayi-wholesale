@@ -1,6 +1,6 @@
 // Team page: add stock and products. Saves to the GitHub repo using the team member's own access key.
 window.manage = function(){
-  const R = C.repo, API = `https://api.github.com/repos/${R.owner}/${R.name}/contents/`, KEY="rawayi-wholesale-key";
+  const R = C.repo, API = `https://api.github.com/repos/${R.owner}/${R.name}/contents/`, KEY="wholesale-key";
   let token = ""; try{ token = localStorage.getItem(KEY) || sessionStorage.getItem(KEY) || ""; }catch{}
   const main = $("#main"); let changes = {}, tab = "stock";
   const b64 = bytes => { let s=""; for(let i=0;i<bytes.length;i+=8192) s+=String.fromCharCode(...bytes.subarray(i,i+8192)); return btoa(s); };
@@ -20,7 +20,7 @@ window.manage = function(){
   const say = (t,c="") => { const m=$("#msg"); if(m){ m.innerHTML = t?`<p class="msg ${c}" role="status">${esc(t)}</p>`:""; m.scrollIntoView({block:"nearest"}); } };
 
   function login(err){
-    main.innerHTML = `<div class="mg" style="max-width:600px"><h1>Manage stock</h1><p class="lead">For the Rawayi team. Enter your access key to add stock and products.</p><div id="msg"></div>
+    main.innerHTML = `<div class="mg" style="max-width:600px"><h1>Manage stock</h1><p class="lead">For the Shantivijay Fashion team. Enter your access key to add stock and products.</p><div id="msg"></div>
      <form id="lf"><label>Access key<input id="tk" type="password" autocomplete="off" required></label><label class="check"><input type="checkbox" id="rem"> Keep me signed in on this device</label><button class="btn">Sign in</button></form>
      <details style="margin-top:28px"><summary><b>How to get an access key</b></summary><ol><li>Open <a style="text-decoration:underline" target="_blank" rel="noopener" href="https://github.com/settings/personal-access-tokens/new">GitHub access tokens</a>, signed in as ${esc(R.owner)}.</li><li>Name it “Wholesale stock” and pick an expiry date.</li><li>Under Repository access choose “Only select repositories”, then ${esc(R.name)}.</li><li>Under Permissions add Contents and set it to Read and write.</li><li>Generate the token, copy it and paste it above. Treat it like a password.</li></ol></details></div>`;
     if(err) say(err,"bad");

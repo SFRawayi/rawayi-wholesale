@@ -1,8 +1,6 @@
-// Settings for the Rawayi wholesale site.
-window.RAWAYI = {
-  whatsapp: "919106746020",
-  instagram: "https://www.instagram.com/rawayi.india",
-  shop: "https://rawayi.com",
+// Settings for the Shantivijay Fashion wholesale site.
+window.SITE = {
+  brand: "Shantivijay Fashion",
   minSets: 4,
   // false: the order form is open without choosing any sets. true: buyers must choose minSets first.
   requireMinimum: false,

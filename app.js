@@ -62,7 +62,7 @@ function home(){
   <a class="wide" href="${link("short-kurta")}"><picture><source media="(max-width:760px)" srcset="${FILES}ChatGPT_Image_Aug_2_2026_03_32_07_PM.png?v=1785665000&width=1100"><img loading="lazy" src="${FILES}ChatGPT_Image_Aug_2_2026_03_30_36_PM.png?v=1785664999&width=2400" alt="Short kurta collection"></picture></a>
   <section class="sec wrap"><h2>New arrivals</h2><div class="grid">${PRODUCTS.filter(p=>p.new).slice(0,4).map(card).join("")}</div></section>
   <div>${ban("elephant-embroidered-kurta","Embroidered kurtas for the wedding season",p=>`${p.fabric}, sizes ${range(p)}, in ${p.colors.length} colours.`,2,"red")}</div>
-  <section class="sec wrap"><h2>How to order</h2><ol class="how"><li><b>Pick your colours</b>Choose at least ${C.minSets} sets of a style. Each set has one piece in every size.</li><li><b>Fill the order form</b>Add your shop details at the bottom of the product page.</li><li><b>We confirm and dispatch</b>Stock that is ready ships straight away. Made-to-order sets take ${C.leadTime}.</li></ol></section>`;
+  <section class="sec wrap"><h2>How to order</h2><ol class="how"><li><b>Pick your colours</b>The minimum is ${C.minSets} sets per style. Each set has one piece in every size.</li><li><b>Fill the order form</b>Add your shop details at the bottom of the product page.</li><li><b>We confirm and dispatch</b>Stock that is ready ships straight away. Made-to-order sets take ${C.leadTime}.</li></ol></section>`;
   const tr = $(".track"), ds = $$(".dots button"); let i = 0;
   const go = n => { i=(n+ds.length)%ds.length; tr.scrollTo({left:i*tr.clientWidth}); };
   ds.forEach((d,n)=>d.onclick=()=>{ clearInterval(timer); go(n); });
@@ -103,13 +103,13 @@ function product(){
    <div class="sum" aria-live="polite"><p class="big" id="tot"></p><p class="note" id="note"></p><button class="btn" id="next">Continue to order form</button></div></div></div></div>
   <section class="order sec" id="order"><div class="wrap"><div class="in"><h2>Order form</h2><div id="formbox"></div></div></div></section>
   <section class="sec wrap"><h2>More from this collection</h2><div class="grid">${PRODUCTS.filter(x=>x!==p&&x.category===p.category).slice(0,4).map(card).join("")}</div></section>`;
-  const state = () => { const rows = p.colors.map((c,i)=>({c,n:qty[i],s:stockOf(p,c)})).filter(r=>r.n), total = rows.reduce((a,r)=>a+r.n,0), late = rows.filter(r=>r.n>r.s); return {rows,total,late,ok:total>=C.minSets}; };
+  const state = () => { const rows = p.colors.map((c,i)=>({c,n:qty[i],s:stockOf(p,c)})).filter(r=>r.n), total = rows.reduce((a,r)=>a+r.n,0), late = rows.filter(r=>r.n>r.s); return {rows,total,late,ok:!C.requireMinimum||total>=C.minSets}; };
   const dispatchText = ({rows,late}) => !rows.length ? (anyReady(p)?`Ready stock ships now. Other sets take ${C.leadTime}`:`${C.leadTime} after order confirmation`) : !late.length ? "Ready to dispatch" : late.length===rows.length && late.every(r=>!r.s) ? `${C.leadTime} after order confirmation` : `${C.leadTime} for ${late.map(r=>`${r.c.name} (${r.n-r.s} of ${r.n} ${r.n===1?"set":"sets"})`).join(", ")}; the rest is ready`;
   const lead = () => { $("#formbox").innerHTML = `<p class="lead">Choose at least ${C.minSets} sets above, then continue. Your style, colours and sets will already be filled in.</p>`; };
   function update(){
     const s = state(); $("#disp").textContent = dispatchText(s);
     $("#tot").textContent = s.total ? `${plural(s.total,"set")}, ${s.total*per} pieces` : "No sets chosen yet";
-    $("#note").textContent = s.ok ? dispatchText(s) : `Add ${plural(C.minSets-s.total,"more set")} to reach the minimum. You can mix colours.`;
+    $("#note").textContent = !C.requireMinimum && s.total<C.minSets ? `Minimum order is ${C.minSets} sets. You can also fill the form now and confirm quantities with us later.` : s.ok ? dispatchText(s) : `Add ${plural(C.minSets-s.total,"more set")} to reach the minimum. You can mix colours.`;
     $("#next").disabled = !s.ok;
   }
   async function show(i){
@@ -119,21 +119,25 @@ function product(){
     if(!cache[i]){ const l = c.images||await photos(c.handle); cache[i] = l.length?l:[c.image]; if(on===i) draw(cache[i]); }
   }
   $$(".cols li").forEach(li=>{ const i=+li.dataset.i, inp=$("input",li);
-    const set = v => { const was=qty[i]; qty[i]=Math.min(999,Math.max(0,Math.floor(v)||0)); inp.value=qty[i]; if(qty[i]!==was){ if(!was) show(i); lead(); } update(); };
+    const set = v => { const was=qty[i]; qty[i]=Math.min(999,Math.max(0,Math.floor(v)||0)); inp.value=qty[i]; if(qty[i]!==was){ if(!was) show(i); if(C.requireMinimum) lead(); } update(); };
     $(".pick",li).onclick=()=>{ show(i); if(innerWidth<=760) $(".gal").scrollIntoView(); };
     $$("[data-d]",li).forEach(b=>b.onclick=()=>set(qty[i]+ +b.dataset.d)); inp.onchange=()=>set(+inp.value); inp.onfocus=()=>inp.select(); });
-  $("#next").onclick = () => {
+  let shown = "";
+  function openForm(){
     const s = state(); if(!s.ok) return;
-    const order = s.rows.map(r=>`${r.c.name}: ${plural(r.n,"set")}`).join(", "), sets = `${plural(s.total,"set")} (${s.total*per} pieces, sizes ${range(p)})`, disp = dispatchText(s);
-    const review = `<div class="review"><b>${esc(p.title)}</b>, ${esc(p.fabric)}<ul>${s.rows.map(r=>`<li>${esc(r.c.name)}: ${plural(r.n,"set")}</li>`).join("")}</ul><p>${sets}</p><p>Dispatch: ${esc(disp)}</p></div>`;
+    const some = s.total>0, later = "To be confirmed";
+    const order = some ? s.rows.map(r=>`${r.c.name}: ${plural(r.n,"set")}`).join(", ") : later, sets = some ? `${plural(s.total,"set")} (${s.total*per} pieces, sizes ${range(p)})` : later, disp = dispatchText(s);
+    const key = order+sets; if(key===shown && $("#formbox iframe")) return; shown = key; // keep what the buyer has already typed
+    const review = some ? `<div class="review"><b>${esc(p.title)}</b>, ${esc(p.fabric)}<ul>${s.rows.map(r=>`<li>${esc(r.c.name)}: ${plural(r.n,"set")}</li>`).join("")}</ul><p>${sets}</p><p>Dispatch: ${esc(disp)}</p></div>` : "";
     if(C.form.url){
       const u = new URL(C.form.url); u.searchParams.set("usp","pp_url"); u.searchParams.set("embedded","true");
       [["product",`${p.title} (${p.fabric})`],["order",order],["sets",sets],["dispatch",disp]].forEach(([k,v])=>C.form[k]&&u.searchParams.set(C.form[k],v));
-      $("#formbox").innerHTML = review+`<iframe title="Wholesale order form" src="${esc(u)}"></iframe><p class="act"><a href="${esc(u).replace("&amp;embedded=true","")}" target="_blank" rel="noopener" style="text-decoration:underline">Open the form in a new tab</a></p>`;
+      $("#formbox").innerHTML = review+`<iframe title="Wholesale order form" loading="lazy" src="${esc(u)}"></iframe><p class="act"><a href="${esc(u).replace("&amp;embedded=true","")}" target="_blank" rel="noopener" style="text-decoration:underline">Open the form in a new tab</a></p>`;
     } else $("#formbox").innerHTML = review+`<p class="act"><a class="btn" target="_blank" rel="noopener" href="${wa(`Wholesale order\n${p.title} (${p.fabric})\n${order}\n${sets}\nDispatch: ${disp}`)}">Send this order on WhatsApp</a></p>`;
-    $("#order").scrollIntoView();
-  };
-  lead(); update(); show(0);
+  }
+  $("#next").onclick = () => { openForm(); $("#order").scrollIntoView(); };
+  if(C.requireMinimum) lead(); else openForm();
+  update(); show(0);
 }
 
 (async()=>{

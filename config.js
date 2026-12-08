@@ -4,6 +4,8 @@ window.RAWAYI = {
   instagram: "https://www.instagram.com/rawayi.india",
   shop: "https://rawayi.com",
   minSets: 4,
+  // false: the order form is open without choosing any sets. true: buyers must choose minSets first.
+  requireMinimum: false,
   leadTime: "20–25 days",
   // Google Form at the bottom of every product page.
   // url: the form's /viewform link. The entry numbers come from the form's "Get pre-filled link".

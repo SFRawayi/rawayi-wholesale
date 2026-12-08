@@ -1,0 +1,1890 @@
+[
+ {
+  "id": "linen-shirt",
+  "title": "Linen Shirt",
+  "category": "shirts",
+  "tags": [
+   "linen"
+  ],
+  "fabric": "Linen blend",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 1,
+  "new": false,
+  "colors": [
+   {
+    "name": "Light Chocolate",
+    "handle": "light-chocolate-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageJan9_2026_02_48_35PM.png"
+   },
+   {
+    "name": "Cloud Blue",
+    "handle": "cloud-blue-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPT_Image_Jan_9_2026_04_31_37_PM.png"
+   },
+   {
+    "name": "Light Blue",
+    "handle": "linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPT_Image_Jan_9_2026_06_16_09_PM.png"
+   },
+   {
+    "name": "Butter Yellow",
+    "handle": "butter-yellow-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A8723.jpg"
+   },
+   {
+    "name": "Light Green",
+    "handle": "light-green-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageJan9_2026_03_37_51PM.png"
+   },
+   {
+    "name": "Sandstone",
+    "handle": "sandstone-color-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A8823.jpg"
+   },
+   {
+    "name": "Sunset Pink",
+    "handle": "sunset-pink-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPT_Image_Mar_7_2026_07_04_44_PM.png"
+   },
+   {
+    "name": "Espresso Brown",
+    "handle": "espresso-brown-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/BeardedManinBrownLinenbytheShore.png"
+   },
+   {
+    "name": "Blush Orange",
+    "handle": "blush-orange-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/c4.png"
+   },
+   {
+    "name": "Teal Blue",
+    "handle": "teal-blue-linen-shirt-copy",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A2511.jpg"
+   },
+   {
+    "name": "Deep Forest Green",
+    "handle": "deep-forest-green-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageApr18_2026_02_33_30PM.png"
+   },
+   {
+    "name": "Classic Black",
+    "handle": "classic-black-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPT_Image_Mar_17_2026_02_41_50_PM.png"
+   },
+   {
+    "name": "Olive Green",
+    "handle": "signature-olive-green-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A2477.jpg"
+   },
+   {
+    "name": "Blush Pink",
+    "handle": "blush-pink-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A8743.jpg"
+   },
+   {
+    "name": "Dusty Pink",
+    "handle": "dusty-pink-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A2543.jpg"
+   },
+   {
+    "name": "White",
+    "handle": "white-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A8706.jpg"
+   },
+   {
+    "name": "Hot Lavender",
+    "handle": "hot-lavender-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/5_09d56ebc-dad0-4977-a112-cffb4e8bf66d.png"
+   },
+   {
+    "name": "Navy Blue",
+    "handle": "navy-blue-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageAug2_2026_09_11_49AM.png"
+   },
+   {
+    "name": "Burnt Terracotta",
+    "handle": "burnt-terracotta-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageSep23_2026_05_38_51PM.png"
+   },
+   {
+    "name": "Cream",
+    "handle": "cream-yellow-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A8664.jpg"
+   },
+   {
+    "name": "Slate Blue",
+    "handle": "slate-blue-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/image5.png"
+   }
+  ]
+ },
+ {
+  "id": "stripe-linen-shirt",
+  "title": "Stripe Linen Shirt",
+  "category": "shirts",
+  "tags": [
+   "linen",
+   "stripe"
+  ],
+  "fabric": "Linen blend",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 9,
+  "new": true,
+  "colors": [
+   {
+    "name": "Midnight Wine",
+    "handle": "midnight-wine-stripe-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ThoughtfulStancebytheTerracottaLattice.png"
+   },
+   {
+    "name": "Urban Sage",
+    "handle": "urban-sage-stripe-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/SmilinginaSagePinstripeShirt.png"
+   },
+   {
+    "name": "Dusty Peach",
+    "handle": "dusty-peach-stripe-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/TaupePinstripeShirtPortrait.png"
+   },
+   {
+    "name": "Black",
+    "handle": "black-contemporary-striped-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A8244.jpg"
+   },
+   {
+    "name": "Light Blue",
+    "handle": "light-blue-stripe-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ContemplativePortraitbytheWindow.png"
+   },
+   {
+    "name": "Olive Taupe",
+    "handle": "olive-taupe-stripe-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageAug3_2026_09_08_47PM.png"
+   },
+   {
+    "name": "Brown",
+    "handle": "brown-stripe-linen-shirt-copy",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/file_000000001c58820bb25549fbca6e3388.png"
+   },
+   {
+    "name": "Pink",
+    "handle": "pink-stripe-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/SmilingManRollingShirtSleeveinWarmInterior.png"
+   },
+   {
+    "name": "Beige",
+    "handle": "beige-stripe-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/file_00000000e234820bbe34a46363bc1775.png"
+   }
+  ]
+ },
+ {
+  "id": "textured-popover-shirt",
+  "title": "Textured Popover Shirt",
+  "category": "shirts",
+  "tags": [
+   "sorin",
+   "vacation"
+  ],
+  "fabric": "Imported fabric",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 10,
+  "new": false,
+  "colors": [
+   {
+    "name": "Espresso",
+    "handle": "espresso-sorin-popover-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/Copyof209A8160.jpg"
+   },
+   {
+    "name": "Olive Green",
+    "handle": "olive-green-sorin-popover-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageSep13_2026_04_38_28PM.png"
+   },
+   {
+    "name": "Ecru",
+    "handle": "ecru-textured-popover-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/WarmMinimalistEditorialPortrait.png"
+   },
+   {
+    "name": "Black",
+    "handle": "black-sorin-popover-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageSep13_2026_04_55_36PM.png"
+   }
+  ]
+ },
+ {
+  "id": "sorin-textured-shirt",
+  "title": "Sorin Textured Shirt",
+  "category": "shirts",
+  "tags": [
+   "sorin"
+  ],
+  "fabric": "Imported fabric",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Lilac Breeze",
+    "handle": "lilac-breeze-sorin-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/Copyof209A8933.jpg"
+   },
+   {
+    "name": "Sage Green",
+    "handle": "sage-green-textured-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/LakesidePortraitinSageGreen_b77f289d-11bf-4234-b2ec-48fdcc77e640.png"
+   },
+   {
+    "name": "Indigo Breeze",
+    "handle": "indigo-breeze-sorin-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/Copyof209A8678.jpg"
+   },
+   {
+    "name": "Powder Blue",
+    "handle": "powder-blue-sorin-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageAug12_2026_02_45_05PM.png"
+   },
+   {
+    "name": "Midnight Black",
+    "handle": "midnight-black-sorin-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageAug12_2026_03_35_08PM.png"
+   }
+  ]
+ },
+ {
+  "id": "sorin-linen-shirt",
+  "title": "Sorin Linen Textured Shirt",
+  "category": "shirts",
+  "tags": [
+   "sorin",
+   "linen"
+  ],
+  "fabric": "Linen blend",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Sunset Peach",
+    "handle": "sunset-peach-sorin-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/Copyof209A8924.jpg"
+   },
+   {
+    "name": "Ivory",
+    "handle": "ivory-sorin-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/Copyof209A8304.jpg"
+   },
+   {
+    "name": "Rust Ember",
+    "handle": "rust-ember-sorin-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/Copyof209A8271.jpg"
+   }
+  ]
+ },
+ {
+  "id": "layered-placket-shirt",
+  "title": "Layered Placket Linen Shirt",
+  "category": "shirts",
+  "tags": [
+   "linen",
+   "embroidered",
+   "vacation"
+  ],
+  "fabric": "Linen blend",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": true,
+  "colors": [
+   {
+    "name": "Dark Brown",
+    "handle": "dark-brown-linen-layered-placket-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/WarmInteriorPortraitinTexturedBrownShirt.png"
+   },
+   {
+    "name": "Rust Red",
+    "handle": "rust-red-layered-placket-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/WarmArchedLoungePortrait.png"
+   },
+   {
+    "name": "Rust",
+    "handle": "rust-linen-layered-placket-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A8589.jpg"
+   },
+   {
+    "name": "Indigo",
+    "handle": "indigo-linen-layered-placket-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/WarmArchedInteriorPortrait_1.png"
+   },
+   {
+    "name": "Sunlit Yellow",
+    "handle": "sunlit-yellow-linen-layered-placket-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A8213.jpg"
+   }
+  ]
+ },
+ {
+  "id": "feather-embroidery-shirt",
+  "title": "Feather Embroidery Resort Shirt",
+  "category": "shirts",
+  "tags": [
+   "linen",
+   "embroidered",
+   "vacation"
+  ],
+  "fabric": "Linen blend",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Cream",
+    "handle": "cream-linen-resort-shirt-with-feather-embroidery",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageMar13_2026_05_35_34PM.png"
+   },
+   {
+    "name": "Brown",
+    "handle": "brown-linen-resort-shirt-with-feather-embroidery",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageMay19_2026_04_37_20PM.png"
+   },
+   {
+    "name": "Black",
+    "handle": "black-linen-resort-shirt-with-feather-embroidery",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A2461_08a28d41-deb3-46f0-951c-0e0570a4c2ce.jpg"
+   }
+  ]
+ },
+ {
+  "id": "crane-embroidery-shirt",
+  "title": "Flying Crane Embroidery Linen Shirt",
+  "category": "shirts",
+  "tags": [
+   "linen",
+   "embroidered",
+   "vacation"
+  ],
+  "fabric": "Linen blend",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Teal Blue",
+    "handle": "teal-blue-linen-shirt-with-flying-crane-embroidery",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A8130_5ed4a11a-8f83-4a0d-a9d4-18be21f62036.jpg"
+   }
+  ]
+ },
+ {
+  "id": "dolphin-embroidery-shirt",
+  "title": "Dolphin Embroidery Linen Shirt",
+  "category": "shirts",
+  "tags": [
+   "linen",
+   "embroidered",
+   "vacation"
+  ],
+  "fabric": "Linen blend",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Sky Blue",
+    "handle": "sky-blue-dolphin-embroidered-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A8850.jpg"
+   }
+  ]
+ },
+ {
+  "id": "split-neck-linen-shirt",
+  "title": "Split-Neck Linen Shirt",
+  "category": "shirts",
+  "tags": [
+   "linen",
+   "vacation"
+  ],
+  "fabric": "Linen blend",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Ecru",
+    "handle": "ecru-linen-split-neck-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageSep13_2026_04_15_16PM.png"
+   },
+   {
+    "name": "Olive Green",
+    "handle": "olive-green-linen-split-neck-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/Copyof209A8125.jpg"
+   },
+   {
+    "name": "Black",
+    "handle": "black-linen-split-neck-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageSep13_2026_04_25_59PM.png"
+   }
+  ]
+ },
+ {
+  "id": "camp-collar-stripe-shirt",
+  "title": "Stripe Camp Collar Shirt",
+  "category": "shirts",
+  "tags": [
+   "stripe",
+   "vacation"
+  ],
+  "fabric": "Poplin",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Blue",
+    "handle": "blue-stripe-camp-collar-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageSep13_2026_07_32_25PM.png"
+   },
+   {
+    "name": "Red",
+    "handle": "red-stripe-camp-collar-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageSep13_2026_07_17_48PM.png"
+   },
+   {
+    "name": "Black",
+    "handle": "black-stripe-camp-collar-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageSep13_2026_08_04_25PM.png"
+   },
+   {
+    "name": "Sand",
+    "handle": "sand-stripe-camp-collar-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageSep13_2026_07_50_45PM.png"
+   }
+  ]
+ },
+ {
+  "id": "tonal-pattern-linen-shirt",
+  "title": "Tonal Pattern Linen Shirt",
+  "category": "shirts",
+  "tags": [
+   "linen"
+  ],
+  "fabric": "Linen blend",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Signature Black",
+    "handle": "signature-black-tonal-pattern-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A7842.jpg"
+   },
+   {
+    "name": "Stone Grey",
+    "handle": "stone-grey-tonal-pattern-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageAug3_2026_08_52_57PM.png"
+   }
+  ]
+ },
+ {
+  "id": "coastal-bloom-shirt",
+  "title": "Coastal Bloom Linen Shirt",
+  "category": "shirts",
+  "tags": [
+   "linen",
+   "printed",
+   "vacation"
+  ],
+  "fabric": "Linen blend",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": true,
+  "colors": [
+   {
+    "name": "Light Blue",
+    "handle": "coastal-bloom-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A7827.jpg"
+   }
+  ]
+ },
+ {
+  "id": "abstract-leaf-shirt",
+  "title": "Abstract Leaf Linen Shirt",
+  "category": "shirts",
+  "tags": [
+   "linen",
+   "printed",
+   "vacation"
+  ],
+  "fabric": "Linen blend",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": true,
+  "colors": [
+   {
+    "name": "Forest Green",
+    "handle": "forest-green-abstract-leaf-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/WarmEditorialPortraitinaCosyInterior.png"
+   }
+  ]
+ },
+ {
+  "id": "textured-linen-shirt",
+  "title": "Textured Linen Shirt",
+  "category": "shirts",
+  "tags": [
+   "linen"
+  ],
+  "fabric": "Linen blend",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Off White",
+    "handle": "ivory-textured-linen-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageJun1_2026_01_32_16PM_4ddd693b-aa27-403e-8cc4-f2e0a6e94248.png"
+   }
+  ]
+ },
+ {
+  "id": "mocha-drift-shirt",
+  "title": "Mocha Drift Abstract Shirt",
+  "category": "shirts",
+  "tags": [
+   "printed"
+  ],
+  "fabric": "Viscose",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Mocha",
+    "handle": "mocha-drift-abstract-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A8841.jpg"
+   }
+  ]
+ },
+ {
+  "id": "cherry-blossom-shirt",
+  "title": "Cherry Blossom Spring Shirt",
+  "category": "shirts",
+  "tags": [
+   "printed"
+  ],
+  "fabric": "Viscose",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "As shown",
+    "handle": "cherry-blossom-spring-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/1_45510732-16f3-41ad-a5b1-df5e2fa7e85e.png"
+   }
+  ]
+ },
+ {
+  "id": "feather-fade-shirt",
+  "title": "Feather Fade Printed Shirt",
+  "category": "shirts",
+  "tags": [
+   "printed"
+  ],
+  "fabric": "Viscose",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "As shown",
+    "handle": "feather-fade-printed-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A8858.jpg"
+   }
+  ]
+ },
+ {
+  "id": "phantom-bloom-shirt",
+  "title": "Phantom Bloom Signature Shirt",
+  "category": "shirts",
+  "tags": [
+   "printed"
+  ],
+  "fabric": "Viscose",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "As shown",
+    "handle": "phantom-bloom-signature-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/2_f39139cd-16cd-469a-8a88-3c7ea34dac0b.png"
+   }
+  ]
+ },
+ {
+  "id": "charcoal-reverie-shirt",
+  "title": "Charcoal Reverie Shirt",
+  "category": "shirts",
+  "tags": [
+   "printed"
+  ],
+  "fabric": "Viscose",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Charcoal",
+    "handle": "charcoal-reverie-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageJun23_2026_03_34_03PM.png"
+   }
+  ]
+ },
+ {
+  "id": "classic-satin-shirt",
+  "title": "Classic Satin Shirt",
+  "category": "shirts",
+  "tags": [],
+  "fabric": "Cotton satin",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Espresso",
+    "handle": "chestnut-brown-classic-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageApr24_2026_08_31_52AM.png"
+   },
+   {
+    "name": "Elite Burgundy",
+    "handle": "elite-burgundy-classic-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/WhatsApp_Image_2026-03-15_at_16.57.24.jpg"
+   }
+  ]
+ },
+ {
+  "id": "poplin-stripe-shirt",
+  "title": "Striped Poplin Shirt",
+  "category": "shirts",
+  "tags": [
+   "stripe"
+  ],
+  "fabric": "Poplin",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Black and Grey",
+    "handle": "black-and-grey-striped-poplin-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageSep9_2026_08_39_27PM.png"
+   }
+  ]
+ },
+ {
+  "id": "rustic-texture-shirt",
+  "title": "Premium Texture Shirt",
+  "category": "shirts",
+  "tags": [],
+  "fabric": "Premium viscose",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Rustic Bronze",
+    "handle": "rustic-bronze-premium-texture-shirt",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A8962.jpg"
+   }
+  ]
+ },
+ {
+  "id": "drawstring-linen-pant",
+  "title": "Drawstring Linen Pant",
+  "category": "pants",
+  "tags": [],
+  "fabric": "Linen blend",
+  "sizes": [
+   "30",
+   "32",
+   "34",
+   "36",
+   "38"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "White",
+    "handle": "white-drawstring-linen-pant",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A8021.jpg"
+   },
+   {
+    "name": "Cream",
+    "handle": "cream-drawstring-linen-pant",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageAug11_2026_07_26_10PM.png"
+   },
+   {
+    "name": "Brown",
+    "handle": "brown-drawstring-linen-pant",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A8311.jpg"
+   },
+   {
+    "name": "Beige",
+    "handle": "beige-drawstring-linen-pant",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A7985.jpg"
+   },
+   {
+    "name": "Grey",
+    "handle": "grey-drawstring-linen-pant",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageAug20_2026_12_02_11PM.png"
+   },
+   {
+    "name": "Black",
+    "handle": "black-drawstring-linen-pant",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A8052_cb401a91-b438-4c26-9b1e-e8bc5cab686e.jpg"
+   }
+  ]
+ },
+ {
+  "id": "ikat-print-short-kurta",
+  "title": "Ikat Print Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Cotton",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 2,
+  "new": false,
+  "colors": [
+   {
+    "name": "Sky Blue",
+    "handle": "sky-blue-ikat-print-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/BJS05233_shopify_optimized.jpg"
+   }
+  ]
+ },
+ {
+  "id": "floral-short-kurta",
+  "title": "Floral Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Cotton",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 3,
+  "new": false,
+  "colors": [
+   {
+    "name": "Ivory Pink",
+    "handle": "ivory-pink-floral-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/BJS05274_shopify_optimized.jpg"
+   }
+  ]
+ },
+ {
+  "id": "gold-motif-short-kurta",
+  "title": "Gold Motif Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Cotton",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 4,
+  "new": false,
+  "colors": [
+   {
+    "name": "Navy Blue",
+    "handle": "navy-blue-gold-motif-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageAug20_2026_04_10_05PM.png"
+   }
+  ]
+ },
+ {
+  "id": "heritage-buta-short-kurta",
+  "title": "Heritage Buta Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Cotton",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 5,
+  "new": false,
+  "colors": [
+   {
+    "name": "Maroon",
+    "handle": "maroon-heritage-buta-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/Copyof209A7945.jpg"
+   }
+  ]
+ },
+ {
+  "id": "indigo-motif-short-kurta",
+  "title": "Indigo Motif Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Linen blend",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 6,
+  "new": false,
+  "colors": [
+   {
+    "name": "Indigo",
+    "handle": "indigo-circular-motif-linen-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A2358.jpg"
+   }
+  ]
+ },
+ {
+  "id": "mughal-arch-short-kurta",
+  "title": "Mughal Arch Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Cotton",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 7,
+  "new": false,
+  "colors": [
+   {
+    "name": "Off White",
+    "handle": "off-white-mughal-arch-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/Copyof209A7893.jpg"
+   }
+  ]
+ },
+ {
+  "id": "paisley-motif-short-kurta",
+  "title": "Paisley Motif Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Cotton",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Sand Beige",
+    "handle": "sand-beige-paisley-motif-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageAug20_2026_05_57_22PM.png"
+   }
+  ]
+ },
+ {
+  "id": "striped-short-kurta",
+  "title": "Striped Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Cotton",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Off White",
+    "handle": "off-white-striped-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/BJS05251.jpg"
+   }
+  ]
+ },
+ {
+  "id": "bandhani-print-short-kurta",
+  "title": "Bandhani Print Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Cotton",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Black",
+    "handle": "black-bandhani-print-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageAug3_2026_02_08_03PM.png"
+   }
+  ]
+ },
+ {
+  "id": "sunset-ikat-short-kurta",
+  "title": "Sunset Ikat Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Linen blend",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Vermilion",
+    "handle": "vermilion-geometric-motif-linen-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A2383_f5ad43c1-a776-411b-b0c7-0e48f2d8d28a.jpg"
+   }
+  ]
+ },
+ {
+  "id": "hand-block-print-short-kurta",
+  "title": "Hand Block Print Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Cotton",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Indigo Blue",
+    "handle": "indigo-blue-hand-block-print-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageAug4_2026_03_03_26PM.png"
+   }
+  ]
+ },
+ {
+  "id": "heritage-vine-short-kurta",
+  "title": "Heritage Vine Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Cotton",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Denim Blue",
+    "handle": "denim-blue-heritage-vine-print-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/Copyof209A9010.jpg"
+   }
+  ]
+ },
+ {
+  "id": "handblock-inspired-short-kurta",
+  "title": "Handblock-Inspired Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Cotton",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Peach",
+    "handle": "peach-handblock-inspired-print-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/Copyof209A7961.jpg"
+   }
+  ]
+ },
+ {
+  "id": "sky-buta-short-kurta",
+  "title": "Sky Buta Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Cotton",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "White and Sky Blue",
+    "handle": "white-sky-blue-buta-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/Copyof209A7928.jpg"
+   }
+  ]
+ },
+ {
+  "id": "ocean-teal-short-kurta",
+  "title": "Ocean Teal Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Cotton",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Teal",
+    "handle": "ocean-teal-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageAug3_2026_04_35_36PM.png"
+   }
+  ]
+ },
+ {
+  "id": "paisley-print-short-kurta",
+  "title": "Paisley Print Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Cotton",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Off White",
+    "handle": "off-white-paisley-print-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageAug3_2026_01_57_12PM_064e267c-3a52-4873-927c-2a40fbc85c9c.png"
+   }
+  ]
+ },
+ {
+  "id": "garden-short-kurta",
+  "title": "Garden Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Cotton",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Off White",
+    "handle": "off-white-garden-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageAug20_2026_06_12_21PM.png"
+   }
+  ]
+ },
+ {
+  "id": "saanjh-printed-short-kurta",
+  "title": "Saanjh Printed Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Linen blend",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "As shown",
+    "handle": "saanjh-printed-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageAug24_2026_04_07_01PM.png"
+   }
+  ]
+ },
+ {
+  "id": "heritage-elephant-linen-short-kurta",
+  "title": "Heritage Elephant Linen Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Linen blend",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Beige Multicolour",
+    "handle": "beige-multicolor-elephant-motif-linen-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A2233.jpg"
+   }
+  ]
+ },
+ {
+  "id": "neelbagh-printed-short-kurta",
+  "title": "Neelbagh Printed Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Linen blend",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "As shown",
+    "handle": "neelbagh-printed-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageAug24_2026_04_42_30PM.png"
+   }
+  ]
+ },
+ {
+  "id": "mosaic-print-short-kurta",
+  "title": "Mosaic Print Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Cotton",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Black",
+    "handle": "black-mosaic-print-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageAug3_2026_05_05_20PM.png"
+   }
+  ]
+ },
+ {
+  "id": "cocoa-bloom-short-kurta",
+  "title": "Cocoa Bloom Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Cotton",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Cocoa",
+    "handle": "cocoa-bloom-printed-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageAug3_2026_03_58_08PM.png"
+   }
+  ]
+ },
+ {
+  "id": "floral-and-bee-short-kurta",
+  "title": "Floral and Bee Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Cotton",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Cream",
+    "handle": "cream-floral-bee-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageAug3_2026_02_18_32PM.png"
+   }
+  ]
+ },
+ {
+  "id": "saffron-leaf-short-kurta",
+  "title": "Saffron Leaf Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Linen blend",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Mustard Yellow",
+    "handle": "mustard-yellow-leaf-motif-linen-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A2222.jpg"
+   }
+  ]
+ },
+ {
+  "id": "floral-pattern-linen-short-kurta",
+  "title": "Floral Pattern Linen Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Linen blend",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Maroon",
+    "handle": "maroon-floral-pattern-linen-short-kurta-1",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A2310.jpg"
+   }
+  ]
+ },
+ {
+  "id": "heritage-elephant-motif-short-kurta",
+  "title": "Heritage Elephant Motif Short Kurta",
+  "category": "short-kurta",
+  "tags": [],
+  "fabric": "Cotton",
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Pink",
+    "handle": "pink-heritage-elephant-motif-short-kurta-copy",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageAug3_2026_03_02_34PM.png"
+   },
+   {
+    "name": "Cobalt Blue",
+    "handle": "cobalt-blue-heritage-elephant-motif-short-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/Copyof209A8018.jpg"
+   }
+  ]
+ },
+ {
+  "id": "elephant-embroidered-kurta",
+  "title": "Elephant Embroidered Motif Kurta",
+  "category": "kurta",
+  "tags": [
+   "haldi"
+  ],
+  "fabric": "Silk blend",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 8,
+  "new": false,
+  "colors": [
+   {
+    "name": "Ivory",
+    "handle": "ivory-elephant-embroidered-motif-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A0443.jpg"
+   },
+   {
+    "name": "Black",
+    "handle": "black-elephant-embroidered-motif-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageApr13_2026_02_06_25PM.png"
+   },
+   {
+    "name": "Sage Green",
+    "handle": "sage-green-elephant-embroidered-motif-kurta-1",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A0649.jpg"
+   },
+   {
+    "name": "Maroon",
+    "handle": "maroon-elephant-embroidered-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPT_Image_Mar_18_2026_06_00_30_PM.png"
+   }
+  ]
+ },
+ {
+  "id": "classic-leaf-embroidered-kurta",
+  "title": "Classic Leaf Embroidered Kurta",
+  "category": "kurta",
+  "tags": [],
+  "fabric": "Silk blend",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Purple",
+    "handle": "classic-purple-leaf-embroidered-motif-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A9070_2e914d79-59fc-4573-aea4-aaebd7806ee3.jpg"
+   },
+   {
+    "name": "Ivory",
+    "handle": "classic-ivory-leaf-embroidered-motif-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/WhatsApp_Image_2026-03-26_at_16.15.00.jpg"
+   },
+   {
+    "name": "Maroon",
+    "handle": "classic-maroon-leaf-embroidered-motif-kurta-1",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A8741.jpg"
+   }
+  ]
+ },
+ {
+  "id": "leaf-embroidery-silk-kurta",
+  "title": "Leaf Embroidery Silk Kurta",
+  "category": "kurta",
+  "tags": [
+   "sangeet",
+   "haldi"
+  ],
+  "fabric": "Silk",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Regal Wine",
+    "handle": "regal-wine-leaf-embroidery-motif-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A8980.jpg"
+   },
+   {
+    "name": "Ivory",
+    "handle": "ivory-leaf-embroidery-motif-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A8700_1.jpg"
+   },
+   {
+    "name": "Navy Blue",
+    "handle": "navy-blue-leaf-embroidery-motif-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/Smilinginembroiderednavykurta.png"
+   }
+  ]
+ },
+ {
+  "id": "bird-embroidered-kurta",
+  "title": "Bird Embroidered Motif Kurta",
+  "category": "kurta",
+  "tags": [],
+  "fabric": "Silk blend",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Blush Pink",
+    "handle": "blush-pink-bird-embroidered-motif-kurta-1",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A0617.jpg"
+   },
+   {
+    "name": "Lilac",
+    "handle": "classic-lilac-bird-embroidered-motif-kurta-2-copy",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A0635.jpg"
+   }
+  ]
+ },
+ {
+  "id": "intricate-embroidery-kurta",
+  "title": "Intricate Embroidery Kurta",
+  "category": "kurta",
+  "tags": [],
+  "fabric": "Silk satin",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Rani Pink",
+    "handle": "rani-pink-ethnic-kurta-with-intricate-gold-embroidery",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A8847.jpg"
+   },
+   {
+    "name": "Heritage Green",
+    "handle": "heritage-green-ethnic-kurta-with-intricate-embroidery",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ChatGPTImageFeb23_2026_06_42_01PM_1.png"
+   }
+  ]
+ },
+ {
+  "id": "royal-vineyard-kurta",
+  "title": "Royal Vineyard Kurta",
+  "category": "kurta",
+  "tags": [],
+  "fabric": "Silk satin",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "As shown",
+    "handle": "royal-dusty-lavender-ethnic-kurta-with-floral-embroidery-copy",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A5832.jpg"
+   }
+  ]
+ },
+ {
+  "id": "ornate-floral-kurta",
+  "title": "Ornate Floral Kurta",
+  "category": "kurta",
+  "tags": [],
+  "fabric": "Silk",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Cream",
+    "handle": "classic-cream-with-ornate-floral-detailing",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A8644.jpg"
+   }
+  ]
+ },
+ {
+  "id": "velvet-motif-kurta",
+  "title": "Velvet Motif Embroidered Kurta",
+  "category": "kurta",
+  "tags": [],
+  "fabric": "Velvet",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": true,
+  "colors": [
+   {
+    "name": "Mustard Gold",
+    "handle": "mustard-gold-motif-embroidered-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/MustardEmbroideredKurtaPortrait.png"
+   },
+   {
+    "name": "Maroon",
+    "handle": "maroon-motif-embroidered-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/MaroonEmbroideredKurtaPortrait_1.png"
+   },
+   {
+    "name": "Olive Green",
+    "handle": "olive-green-embroidered-kurta-1",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/SmilinginanOliveGreenKurta.png"
+   }
+  ]
+ },
+ {
+  "id": "rust-motif-kurta",
+  "title": "Motif Embroidered Kurta",
+  "category": "kurta",
+  "tags": [],
+  "fabric": "Viscose-based silk",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": true,
+  "colors": [
+   {
+    "name": "Rust Orange",
+    "handle": "rust-orange-motif-embroidered-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/RustOrangeEmbroideredKurtaPortrait.png"
+   }
+  ]
+ },
+ {
+  "id": "regal-elephant-kurta",
+  "title": "Regal Elephant Embroidered Kurta",
+  "category": "kurta",
+  "tags": [],
+  "fabric": "Silk",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": true,
+  "colors": [
+   {
+    "name": "Black",
+    "handle": "black-regal-elephant-embroidered-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/BlackKurtawithOrnateEmbroideredCollar.png"
+   }
+  ]
+ },
+ {
+  "id": "blossom-embroidered-kurta",
+  "title": "Blossom Embroidered Kurta",
+  "category": "kurta",
+  "tags": [],
+  "fabric": "Silk",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": true,
+  "colors": [
+   {
+    "name": "Light Green",
+    "handle": "light-green-blossom-embroidered-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/ManinSilverEmbroideredKurta.png"
+   }
+  ]
+ },
+ {
+  "id": "royale-neck-work-kurta",
+  "title": "Royale Neck Work Kurta",
+  "category": "kurta",
+  "tags": [],
+  "fabric": "Silk",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": true,
+  "colors": [
+   {
+    "name": "Ivory",
+    "handle": "ivory-royale-neck-work-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/file_000000005efc82079f975dc71880b90c.png"
+   },
+   {
+    "name": "Black",
+    "handle": "black-royale-neck-work-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/file_000000003510820ba8d66f0d328c78db.png"
+   }
+  ]
+ },
+ {
+  "id": "peacock-garden-kurta",
+  "title": "Peacock Garden Embroidered Kurta",
+  "category": "kurta",
+  "tags": [],
+  "fabric": "Silk",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": true,
+  "colors": [
+   {
+    "name": "Creamish Pink",
+    "handle": "creamish-pink-peacock-garden-embroidered-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/file_000000006f74820bb0bde01a0c8abb02.png"
+   }
+  ]
+ },
+ {
+  "id": "all-over-embroidery-kurta",
+  "title": "All-Over Embroidery Kurta",
+  "category": "kurta",
+  "tags": [
+   "mehandi"
+  ],
+  "fabric": "Silk satin",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Soft Pistachio",
+    "handle": "soft-pistachio-green-kurta-with-delicate-all-over-embroidery",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A0591.jpg"
+   }
+  ]
+ },
+ {
+  "id": "abstract-print-kurta",
+  "title": "Abstract Print Kurta",
+  "category": "kurta",
+  "tags": [
+   "mehandi",
+   "haldi"
+  ],
+  "fabric": "Modal silk",
+  "sizes": [
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "best": 0,
+  "new": false,
+  "colors": [
+   {
+    "name": "Ash Green",
+    "handle": "ash-green-abstract-print-kurta",
+    "image": "https://cdn.shopify.com/s/files/1/0861/7227/0867/files/209A2662.jpg"
+   }
+  ]
+ }
+]
